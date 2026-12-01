@@ -1,0 +1,14 @@
+{
+  "title": "2026 追星与旅行足迹",
+  "subtitle": "NIGHT FLIGHT LOG · WORLDWIDE",
+  "theme": "rose-gold",
+  "stops": [
+    { "name": "北京", "en": "BEIJING", "lng": 116.4074, "lat": 39.9042, "tag": "启程", "holdSec": 1.3, "labelOffset": [-14, -48] },
+    { "name": "杭州", "en": "HANGZHOU", "lng": 120.1551, "lat": 30.2741, "tag": "第一站", "holdSec": 1.9, "arcBias": -0.14, "labelOffset": [0, 38] },
+    { "name": "北京", "en": "BEIJING", "lng": 116.4074, "lat": 39.9042, "tag": "短暂停留", "holdSec": 1.7, "arcBias": -0.16 },
+    { "name": "首尔", "en": "SEOUL", "lng": 126.9780, "lat": 37.5665, "tag": "跨海奔赴", "holdSec": 2.0, "arcBias": 0.12, "labelOffset": [12, -44] },
+    { "name": "釜山", "en": "BUSAN", "lng": 129.0756, "lat": 35.1796, "tag": "海滨之夜", "holdSec": 1.8, "arcBias": -0.12, "labelOffset": [-4, 36] },
+    { "name": "大阪", "en": "OSAKA", "lng": 135.5023, "lat": 34.6937, "tag": "关西终章", "holdSec": 2.0, "arcBias": 0.14, "labelOffset": [30, -34] },
+    { "name": "北京", "en": "BEIJING", "lng": 116.4074, "lat": 39.9042, "tag": "平安返程", "holdSec": 3.0, "arcBias": 0.20 }
+  ]
+}

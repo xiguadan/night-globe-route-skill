@@ -1,0 +1,18 @@
+{
+  "title": "2026 环球追星与旅行足迹",
+  "subtitle": "WORLD TOUR · 10 STOPS ACROSS 4 CONTINENTS",
+  "accentColor": "#FF8FAB",
+  "goldColor": "#FFE0A3",
+  "stops": [
+    { "name": "北京", "en": "BEIJING", "lng": 116.4074, "lat": 39.9042, "tag": "01 · 启程", "holdSec": 1.2 },
+    { "name": "东京", "en": "TOKYO", "lng": 139.6503, "lat": 35.6762, "tag": "02 · 东京巨蛋", "holdSec": 1.6, "arcBias": 0.12 },
+    { "name": "悉尼", "en": "SYDNEY", "lng": 151.2093, "lat": -33.8688, "tag": "03 · 跨越赤道", "holdSec": 1.9, "arcBias": -0.08 },
+    { "name": "新加坡", "en": "SINGAPORE", "lng": 103.8198, "lat": 1.3521, "tag": "04 · 花园之夜", "holdSec": 1.8, "arcBias": 0.10 },
+    { "name": "迪拜", "en": "DUBAI", "lng": 55.2708, "lat": 25.2048, "tag": "05 · 沙漠星海", "holdSec": 1.8, "arcBias": 0.08 },
+    { "name": "巴黎", "en": "PARIS", "lng": 2.3522, "lat": 48.8566, "tag": "06 · 浪漫左岸", "holdSec": 1.9, "arcBias": 0.10, "labelOffset": [18, 34] },
+    { "name": "伦敦", "en": "LONDON", "lng": -0.1278, "lat": 51.5074, "tag": "07 · 泰晤士夜色", "holdSec": 1.6, "arcBias": -0.12, "labelOffset": [-18, -42] },
+    { "name": "纽约", "en": "NEW YORK", "lng": -74.0060, "lat": 40.7128, "tag": "08 · 跨越大西洋", "holdSec": 2.0, "arcBias": 0.08 },
+    { "name": "洛杉矶", "en": "LOS ANGELES", "lng": -118.2437, "lat": 34.0522, "tag": "09 · 西岸落日", "holdSec": 1.8, "arcBias": -0.10 },
+    { "name": "北京", "en": "BEIJING", "lng": 116.4074, "lat": 39.9042, "tag": "10 · 环球归来", "holdSec": 3.0, "arcBias": 0.08 }
+  ]
+}
